@@ -1,0 +1,9 @@
+streamlit
+pandas
+plotly
+openpyxl
+flask
+flask-cors
+requests
+pyarrow
+python-dotenv

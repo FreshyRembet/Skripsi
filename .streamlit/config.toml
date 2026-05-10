@@ -1,0 +1,7 @@
+[theme]
+# Dark Mode "Gen Z" Aesthetic
+primaryColor = "#00E5FF"  # Neon Cyan
+backgroundColor = "#0F172A" # Dark Slate / Midnight
+secondaryBackgroundColor = "#1E293B" # Slightly lighter dark for sidebar/inputs
+textColor = "#F8FAFC" # Off-white
+font = "sans serif"

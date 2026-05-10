@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap');
+
+/* GLOBAL STYLES */
+html,
+body,
+[class*="st-"] {
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Background gradient for depth */
+.stApp {
+    background: radial-gradient(circle at top center, #1E293B, #0F172A);
+    background-size: cover;
+}
+
+/* --- HEADER --- */
+/* Override minimal streamlit */
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+.main-title {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 800;
+    font-size: 3rem;
+    background: linear-gradient(180deg, #F8FAFC 20%, #94A3B8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 0;
+    letter-spacing: -1px;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.sub-title {
+    color: #00E5FF;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    opacity: 0.9;
+    text-align: center;
+}
+
+/* --- CUSTOM NAVIGATION BAR --- */
+/* Specific styling for the columns containing buttons */
+div.stButton>button {
+    width: 100%;
+    border-radius: 12px;
+    height: 3.5rem;
+    background-color: rgba(255, 255, 255, 0.03);
+    color: #94A3B8;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.2s ease-in-out;
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+div.stButton>button:hover {
+    border-color: #00E5FF;
+    color: #00E5FF;
+    background-color: rgba(0, 229, 255, 0.05);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+div.stButton>button:focus:not(:active) {
+    border-color: #00E5FF;
+    color: #00E5FF;
+}
+
+/* GLASSMORPHISM CARDS */
+div.css-1r6slb0,
+.stMetric,
+.kpi-card {
+    background: rgba(30, 41, 59, 0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+/* METRICS */
+[data-testid="stMetricValue"] {
+    font-size: 2.5rem;
+    font-weight: 800;
+    background: linear-gradient(to right, #00E5FF, #2979FF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #64748B;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* INPUTS */
+.stSelectbox>div>div,
+.stMultiSelect>div>div,
+.stTextInput>div>div {
+    background-color: rgba(15, 23, 42, 0.6) !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+    color: white !important;
+    border-radius: 12px !important;
+}
+
+/* CHAT BUBBLES */
+.stChatMessage {
+    background-color: rgba(255, 255, 255, 0.03);
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
